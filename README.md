@@ -68,15 +68,16 @@ I believe in writing clean, maintainable code, embracing new challenges, and tur
   <i>"Always learning, always building, always growing."</i>
 </p>
 
+
 ---
 
 ### 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=archana-ss&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=archana-ss&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=archana-ss&show_icons=true&hide_border=true&theme=tokyonight" height="170" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=archana-ss&layout=compact&hide_border=true&theme=tokyonight" height="170" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=archana-ss&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=archana-ss&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
