@@ -1,4 +1,3 @@
-
 # Hi there, I'm Archana Shetty! 👋
 
 ### 💻 Full Stack Developer | Computer Science & Engineering Graduate
@@ -69,15 +68,21 @@ I believe in writing clean, maintainable code, embracing new challenges, and tur
 </p>
 
 
+
 ---
 
 ### 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=archana-ss&show_icons=true&hide_border=true&theme=tokyonight" height="170" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=archana-ss&layout=compact&hide_border=true&theme=tokyonight" height="170" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=archana-ss&theme=tokyonight" height="170" alt="GitHub Statistics" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=archana-ss&theme=tokyonight" height="170" alt="Top Languages" />
 </p>
 
+<!--
+### 🔥 Contribution Streak
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=archana-ss&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=archana-ss&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
+-->
+
