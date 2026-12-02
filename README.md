@@ -1,5 +1,9 @@
 # 💫 About Me:
-A passionate Web developer,I am a Computer Science and Engineering Student. I consider myself a responsible and orderly person. My objective is to pursue a challenging career with dedication and provide my efficiency to the fullest. I know C programming, JAVA, HTML, CSS, JavaScript & DSA. I love programming and web development.
+I'm a Computer Science and Engineering graduate and a Full Stack Developer passionate about building user-centric, scalable, and efficient web applications.
+
+I enjoy exploring new technologies, solving problems through code, and continuously expanding my knowledge of software development. My technical interests include full-stack development, backend engineering, databases, and data structures & algorithms.
+
+I believe in continuous learning, writing clean and maintainable code, and turning ideas into meaningful software solutions.
 
 
 ## 🌐 Socials:
